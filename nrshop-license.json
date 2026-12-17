@@ -1,4 +1,4 @@
 {
-  "payload": "{\"product\":\"NR SHOP LOCAL\",\"licenseId\":\"8d47d9b09a7ded2cac46704bc626767d\",\"status\":\"disabled\",\"revision\":2,\"changedAt\":1797523789853}",
-  "signature": "YWt+cP9P6Y/UV8CZyguGopW4+/gwY8IcSCOaQfIYW8FqQrlIpNCoYBvrbVq57BLVViIsOh/+HErmUzvByTheAQ=="
+  "payload": "{\"product\":\"NR SHOP LOCAL\",\"licenseId\":\"8d47d9b09a7ded2cac46704bc626767d\",\"status\":\"active\",\"revision\":3,\"changedAt\":1797524150110}",
+  "signature": "SJGR0rQLW5uRp+YD/u/KyxyodqIgVWIq1M1BWfe+SWLNI75t7ypH6vsidtK//YVeQDPvocEu9VH63J8C0QgWDQ=="
 }
